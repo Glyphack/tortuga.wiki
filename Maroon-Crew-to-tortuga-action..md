@@ -1,1 +1,1 @@
-![Demo Animation](../assets/FlowCharts/MarronCrewToTortuga.png?raw=true)
+![Flow Chart](https://github.com/Glyphack/tortuga/blob/assets/FlowCharts/MarronCrewToTortuga.png)
